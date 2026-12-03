@@ -1,0 +1,42 @@
+{
+  "supermarketName": "SRI LAKSHMI NARASIMHA MART",
+  "generatedDate": "2026-11-19T16:00:00.000Z",
+  "branches": [
+    {
+      "code": "SLNM-HYD-01",
+      "name": "Main Supermarket - KPHB Colony",
+      "address": "Road No. 1, Phase 1, KPHB Colony, Kukatpally, Hyderabad - 500072",
+      "todayGrossTurnover": 128450.00,
+      "posTransactions": 142,
+      "onlineOrders": 38,
+      "cashDrawerReconciliation": {
+        "openingFloat": 10000.00,
+        "cashSales": 48200.00,
+        "upiSales": 64150.00,
+        "cardSales": 16100.00,
+        "closingExpectedCash": 58200.00
+      }
+    }
+  ],
+  "topSellingGroceries": [
+    { "name": "Daawat Rozana Super Basmati Rice (1 kg)", "unitsSoldToday": 84, "revenue": 9996.00 },
+    { "name": "Sri Lakshmi Premium Sona Masoori Rice (5 kg)", "unitsSoldToday": 62, "revenue": 18290.00 },
+    { "name": "Tata Sampann Unpolished Toor Dal (1 kg)", "unitsSoldToday": 76, "revenue": 12540.00 },
+    { "name": "Freedom Refined Sunflower Oil (1 Litre)", "unitsSoldToday": 95, "revenue": 12540.00 },
+    { "name": "Amul Pure Desi Ghee (1 Litre)", "unitsSoldToday": 32, "revenue": 18528.00 },
+    { "name": "Farm Fresh Desi Tomatoes (1 kg)", "unitsSoldToday": 115, "revenue": 2990.00 }
+  ],
+  "financialPerformance": {
+    "totalRevenueMonthToDate": 845200.00,
+    "cogsEstimated": 608544.00,
+    "grossMarginPercentage": "28.0%",
+    "storeExpenses": {
+      "rent": 85000.00,
+      "electricity": 28450.00,
+      "staffWages": 165000.00,
+      "transportLogistics": 12000.00,
+      "maintenance": 6500.00
+    },
+    "netProfitMonthToDate": 139706.00
+  }
+}

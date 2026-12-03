@@ -1,0 +1,10 @@
+======================================================================
+ SRI LAKSHMI NARASIMHA MART - Supermarket Management & POS Backend
+======================================================================
+[DB] MySQL server offline (ECONNREFUSED). Gracefully using SQLite persistence.
+[DB] Database schema synchronized successfully (SQLITE).
+[SEED] Checking if database already has seed data...
+[SEED] Database already populated. Skipping duplicate seeding.
+[HTTP] Backend Server running at http://localhost:5000
+[HTTP] Health check: http://localhost:5000/api/health
+======================================================================
